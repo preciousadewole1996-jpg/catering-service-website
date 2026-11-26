@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P&amp;A Catering Services | Event &amp; Corporate Dining</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#" class="logo">P<span>&amp;</span>A Catering Services</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          &#9776;
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#services">Packages</a>
+          <a href="#menu">Sample Menu</a>
+          <a href="#booking" class="btn-nav">Book Event</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="badge">Full-Service Event Catering</p>
+        <h1>Unforgettable Flavors for Every Celebration</h1>
+        <p class="hero-sub">
+          From intimate family dinners to grand weddings and corporate
+          conferences, we craft fresh, custom menus tailored to your guests.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary">Request a Quote</a>
+          <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Crafted Fresh, Served with Excellence</h2>
+          <p>
+            At P&amp;A Catering Services, we believe great food brings people
+            together. Our culinary team combines local spices, farm-fresh
+            ingredients, and polished hospitality to make hosting effortless.
+          </p>
+          <ul class="highlights">
+            <li>
+              <strong>Custom Menus:</strong> Tailored for dietary needs and
+              cultural preferences.
+            </li>
+            <li>
+              <strong>Punctual Setup:</strong> Complete buffet styling, chafing
+              dishes, and staff.
+            </li>
+            <li>
+              <strong>Flexible Scale:</strong> Serving groups from 20 to 1,000+
+              guests.
+            </li>
+          </ul>
+        </div>
+        <div class="stats-box">
+          <div class="stat">
+            <h3>500+</h3>
+            <p>Events Catered</p>
+          </div>
+          <div class="stat">
+            <h3>100%</h3>
+            <p>Freshly Prepared</p>
+          </div>
+          <div class="stat">
+            <h3>4.9/5</h3>
+            <p>Client Rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering Packages -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Catering Packages</h2>
+          <p>
+            Choose a tier that fits your occasion, or ask for a custom quote.
+          </p>
+        </div>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Corporate &amp; Office</h3>
+            <p class="price">From $18 / guest</p>
+            <p>Ideal for meetings, workshops, and executive luncheons.</p>
+            <ul>
+              <li>2 Main Entrees &amp; 2 Sides</li>
+              <li>Fresh Salads &amp; Pastries</li>
+              <li>Disposable Eco-Ware Included</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline">Select Package</a>
+          </div>
+
+          <div class="card card-featured">
+            <span class="tag">Most Popular</span>
+            <h3>Weddings &amp; Galas</h3>
+            <p class="price">From $35 / guest</p>
+            <p>Full-service buffet or plated dining with dedicated servers.</p>
+            <ul>
+              <li>Appetizer &amp; Small Chops Reception</li>
+              <li>3 Main Courses &amp; 3 Signature Sides</li>
+              <li>Dessert Table &amp; Uniformed Waitstaff</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary">Select Package</a>
+          </div>
+
+          <div class="card">
+            <h3>Private Parties</h3>
+            <p class="price">From $24 / guest</p>
+            <p>Perfect for birthdays, anniversaries, and home gatherings.</p>
+            <ul>
+              <li>Finger Foods &amp; Grill Platters</li>
+              <li>2 Main Dishes &amp; 2 Sides</li>
+              <li>Chafing Dish Setup &amp; Pickup</li>
+            </ul>
+            <a href="#booking" class="btn btn-outline">Select Package</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Sample Menu -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Sample Menu Highlights</h2>
+          <p>Tap a category below to preview our crowd favorites.</p>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mains">Main Dishes</button>
+            <button class="filter-btn" data-filter="starters">
+              Starters &amp; Grills
+            </button>
+            <button class="filter-btn" data-filter="desserts">
+              Desserts &amp; Drinks
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <div class="menu-item" data-category="mains">
+            <h4>Smoky Party Jollof &amp; Grilled Chicken</h4>
+            <p>
+              Wood-smoked long-grain rice served with herb-marinated grilled
+              chicken and fried plantains.
+            </p>
+          </div>
+          <div class="menu-item" data-category="mains">
+            <h4>Herb-Crusted Roast Beef &amp; Garlic Mash</h4>
+            <p>
+              Slow-roasted tenderloin medallions with creamy mashed potatoes and
+              peppercorn jus.
+            </p>
+          </div>
+          <div class="menu-item" data-category="starters">
+            <h4>Signature Small Chops Platter</h4>
+            <p>
+              Crispy vegetable spring rolls, spiced beef samosas, puff-puff, and
+              peppered gizzards.
+            </p>
+          </div>
+          <div class="menu-item" data-category="starters">
+            <h4>Chargrilled Suya &amp; Pepper Prawns</h4>
+            <p>
+              Skewered spiced beef strips and jumbo garlic-chili prawns with
+              fresh onion slaw.
+            </p>
+          </div>
+          <div class="menu-item" data-category="desserts">
+            <h4>Tropical Fruit Parfait &amp; Mini Cakes</h4>
+            <p>
+              Layered Greek yogurt, granola, seasonal fruits, and bite-sized red
+              velvet cupcakes.
+            </p>
+          </div>
+          <div class="menu-item" data-category="desserts">
+            <h4>Hibiscus Zobo &amp; Fresh Chapman Bar</h4>
+            <p>
+              Chilled spiced hibiscus infusion and citrus mocktails garnished
+              with cucumber and mint.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking / Inquiry Form -->
+    <section id="booking" class="section section-alt">
+      <div class="container booking-wrapper">
+        <div class="booking-info">
+          <h2>Book Your Event</h2>
+          <p>
+            Fill out your event details and we will send a tailored menu
+            proposal within 24 hours.
+          </p>
+          <p><strong>Phone / WhatsApp:</strong> +441733213213</p>
+          <p><strong>Email:</strong> preciousadewole1996@gmail.com</p>
+          <p>
+            <strong>Service Areas:</strong> University Centre Peterborough Park
+            Crescent, Peterborough PE1 4DZ
+          </p>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <label>
+            Your Name
+            <input
+              type="text"
+              id="clientName"
+              placeholder="e.g., Precious Adewole"
+              required
+            />
+          </label>
+          <label>
+            Phone or WhatsApp Number
+            <input
+              type="tel"
+              id="clientPhone"
+              placeholder="e.g., +441733213213"
+              required
+            />
+          </label>
+          <div class="form-row">
+            <label>
+              Event Date
+              <input type="date" id="eventDate" required />
+            </label>
+            <label>
+              Estimated Guests
+              <input
+                type="number"
+                id="guestCount"
+                min="10"
+                placeholder="e.g., 120"
+                required
+              />
+            </label>
+          </div>
+          <label>
+            Event Type
+            <select id="eventType">
+              <option value="Wedding / Reception">Wedding / Reception</option>
+              <option value="Corporate Event">Corporate Event</option>
+              <option value="Birthday / Private Party">
+                Birthday / Private Party
+              </option>
+              <option value="Other Celebration">Other Celebration</option>
+            </select>
+          </label>
+          <label>
+            Menu Notes or Special Requests
+            <textarea
+              id="eventNotes"
+              rows="3"
+              placeholder="Tell us your preferred dishes, venue location, or budget..."
+            ></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary full-width">
+            Send Inquiry
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 P&amp;A Catering Services. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
